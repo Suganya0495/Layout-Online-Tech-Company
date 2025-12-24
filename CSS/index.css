@@ -1,0 +1,58 @@
+.navbar-area {
+      background: #d59eea;
+      padding: 10px 0;
+    }
+
+    .search-box input {
+      border-radius: 35px;
+      padding-left: 20px;
+    }
+        
+ .hero-section {
+            padding: 60px 20px;
+        }
+        .left-box {
+            background: linear-gradient(135deg, #00386b, #001f3f);
+            color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+        }
+        .right-img img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+        .btn-custom {
+            background: #f4a340;
+            border: none;
+            padding: 8px 22px;
+            border-radius: 6px;
+        }
+        .social-icons i {
+            font-size: 20px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+        
+.page {
+  animation: flipIn 0.8s ease forwards;
+  transform-origin: left center;
+}
+
+@keyframes flipIn {
+  from {
+    transform: rotateY(-90deg);
+    opacity: 0;
+  }
+  to {
+    transform: rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+/* Prevent horizontal scroll during flip */
+body {
+  overflow-x: hidden;
+}        
+ 
